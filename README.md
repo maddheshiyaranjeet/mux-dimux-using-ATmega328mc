@@ -3,7 +3,7 @@ This project presents a simple and interactive implementation of Multiplexer (MU
 
 
 # Arduino-Based MUX/DEMUX Kit
-
+ 
 ## 📌 Overview
 
 This project demonstrates how to implement **Multiplexer (MUX)** and **Demultiplexer (DEMUX)** functionality using an Arduino Uno (ATmega328P). It is designed for students and beginners to understand digital logic concepts through practical implementation.
